@@ -7,16 +7,16 @@
   "ref": "refs/heads/main",
   "workerSha": "44933a5ced7225ad08aa2a140062ed7416c79c57",
   "vettedStateSha": "d0e9be11bf5c6fc77c84f0222923b1a599090ece",
-  "generatedAt": "2026-12-17T22:43:44.503Z",
-  "plaintextSha256": "fd52f3ac29cca373e3c426df73056af3f635a6a89c0fcf5e84addefeb84679d3",
+  "generatedAt": "2026-12-18T01:50:24.921Z",
+  "plaintextSha256": "32781f3e5d49dc7353ca879def4252c1747d526d824731bd10f61602ad2cf5b2",
   "plaintextBytes": 3553388,
-  "encryptedSha256": "4daaa5811b2a80906c72061b435dbf47c76715442fe71fb5d52e46444da55a03",
+  "encryptedSha256": "a2bec3cc0d975ba298e38548e01e815875ad321ab6b0535afd5ec9b8f51074a0",
   "encryptedBytes": 3553945,
   "chunks": [
     {
       "name": "worker-state.part-0000.enc",
       "bytes": 3553945,
-      "sha256": "4daaa5811b2a80906c72061b435dbf47c76715442fe71fb5d52e46444da55a03"
+      "sha256": "a2bec3cc0d975ba298e38548e01e815875ad321ab6b0535afd5ec9b8f51074a0"
     }
   ]
 }
